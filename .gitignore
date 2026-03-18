@@ -1,0 +1,10 @@
+data/database.sqlite
+data/covers/
+data/upload_errors.log
+*.log
+tools/php/php-test.zip
+scripts/test_fetch.php
+scripts/test_http.php
+scripts/fetch_covers.php
+scripts/fetch_covers_force.php
+scripts/fetch_covers.ps1
